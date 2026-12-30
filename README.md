@@ -40,14 +40,6 @@ Para usar, é só digitar o nome da cidade e clicar na lupa ou apertar `Enter`. 
 - Git e GitHub
 - GitHub Pages (hospedagem)
 
-## 🔧 O que eu mudei nesta revisão
-
-Em 2026, revisei o projeto com a ajuda do **Claude**, que encontrou e corrigiu estes problemas:
-
-- O vento aparecia com o valor errado. A API manda em metros por segundo, e agora o site converte para km/h.
-- A busca só funcionava clicando na lupa. Agora também dá para apertar `Enter`.
-- Parte dos textos estava em inglês. Agora tudo aparece em português, até a descrição do tempo, que já vem traduzida da API.
-
 ## 🧠 O que eu aprendi
 
 - Buscar dados de uma **API** com `fetch` e ler a resposta em JSON usando `.then`
