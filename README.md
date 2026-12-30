@@ -40,6 +40,14 @@ Para usar, é só digitar o nome da cidade e clicar na lupa ou apertar `Enter`. 
 - Git e GitHub
 - GitHub Pages (hospedagem)
 
+## ➕ O que eu acrescentei
+
+Depois de terminar o projeto do vídeo, eu acrescentei:
+
+- Busca com a tecla `Enter`, além do clique na lupa.
+- Conversão do vento para km/h, já que a API manda o valor em metros por segundo.
+- Textos em português, até a descrição do tempo, que já vem traduzida da API.
+
 ## 🧠 O que eu aprendi
 
 - Buscar dados de uma **API** com `fetch` e ler a resposta em JSON usando `.then`
