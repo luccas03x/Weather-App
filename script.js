@@ -4,6 +4,14 @@ const weatherBox = document.querySelector('.weather-box');
 const weatherDetails = document.querySelector('.weather-details');
 const error404 = document.querySelector('.not-found');
 const cityHide = document.querySelector('.city-hide');
+const input = document.querySelector('.search-box input');
+
+// Pesquisa também ao apertar Enter
+input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        search.click();
+    }
+});
 
 search.addEventListener('click', () => {
     
@@ -13,7 +21,7 @@ search.addEventListener('click', () => {
     if (city == '')
         return;
 
-    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${APIKey}`).then(response => response.json()).then(json => {
+    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&lang=pt_br&appid=${APIKey}`).then(response => response.json()).then(json => {
 
         if (json.cod == '404') {
             cityHide.textContent = city;
@@ -78,7 +86,8 @@ search.addEventListener('click', () => {
             temperature.innerHTML = `${parseInt(json.main.temp)}<span>°C</span>`;
             description.innerHTML = `${json.weather[0].description}`;
             humidity.innerHTML = `${json.main.humidity}%`;
-            wind.innerHTML = `${parseInt(json.wind.speed)}Km/h`;
+            // A API manda o vento em metros por segundo, por isso o * 3.6
+            wind.innerHTML = `${Math.round(json.wind.speed * 3.6)}km/h`;
 
             const infoWeather = document.querySelector('.info-weather');
             const infoHumidity = document.querySelector('.info-humidity');

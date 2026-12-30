@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Prévia do site: o clima de São Paulo no computador, o de Curitiba no celular e o aviso de localização não encontrada" src="./readme/banner.jpg" width="100%">
+  <img alt="Prévia do site: o clima de São Paulo no computador, o de Londres no celular e o aviso de localização não encontrada" src="./readme/banner.jpg" width="100%">
 </p>
 
 ## 📌 Sobre
@@ -18,12 +18,12 @@ Esse é um site feito só com HTML, CSS e JavaScript. Fiz ele em 2024, acompanha
 
 Os dados vêm da API do [OpenWeather](https://openweathermap.org/), que devolve o clima atual de cidades do mundo todo.
 
-Para usar, é só digitar o nome da cidade e clicar na lupa. 🔍
+Para usar, é só digitar o nome da cidade e clicar na lupa ou apertar `Enter`. 🔍
 
 ## ✨ Funcionalidades
 
 - Busca do clima atual pelo nome da cidade
-- Temperatura em °C, descrição do tempo, umidade e velocidade do vento
+- Temperatura em °C, descrição do tempo, umidade e velocidade do vento em km/h
 - Imagem que muda de acordo com o tempo: sol, nuvens, chuva, neve ou névoa
 - Aviso de "Localização não encontrada!" quando a cidade não existe
 - Card que começa só com a busca e cresce para mostrar o resultado
@@ -39,6 +39,14 @@ Para usar, é só digitar o nome da cidade e clicar na lupa. 🔍
 - Google Fonts (fonte Poppins)
 - Git e GitHub
 - GitHub Pages (hospedagem)
+
+## 🔧 O que eu mudei nesta revisão
+
+Em 2026, revisei o projeto com a ajuda do **Claude**, que encontrou e corrigiu estes problemas:
+
+- O vento aparecia com o valor errado. A API manda em metros por segundo, e agora o site converte para km/h.
+- A busca só funcionava clicando na lupa. Agora também dá para apertar `Enter`.
+- Parte dos textos estava em inglês. Agora tudo aparece em português, até a descrição do tempo, que já vem traduzida da API.
 
 ## 🧠 O que eu aprendi
 
